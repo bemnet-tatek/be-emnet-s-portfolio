@@ -27,7 +27,7 @@ export const RESUME_DATA: ResumeData = {
       title: "AI Workflow Project",
       description: "Designed and executed a structured AI workflow showcasing technical and problem-solving ability.",
       links: ["#"],
-      screenshots: ["https://picsum.photos/600/300"]
+      screenshots: ["https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"]
     }
   ],
   education: {
@@ -45,13 +45,13 @@ export const RESUME_DATA: ResumeData = {
   ],
   contact_info: {
     "location": "Addis Ababa, Ethiopia",
-    "email": "bemnet.tatek@example.com", 
+    "email": "beemnettatek@gmail.com", 
     "phone": "+251 900 000 000" 
   },
   online_links: {
-    "github": "https://github.com",
-    "linkedin": "https://linkedin.com",
-    "instagram": "https://instagram.com",
+    "github": "https://github.com/bemnet-tatek",
+    "linkedin": "https://www.linkedin.com/in/be-emnet-tatek-234a833a0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagram": "https://www.instagram.com/itz._bemnet/",
     "telegram": "https://t.me/dragon_bem"
   },
   resume_cv: "#",
